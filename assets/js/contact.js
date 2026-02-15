@@ -1,5 +1,5 @@
 document.addEventListener("DOMContentLoaded", function () {
-  emailjs.init("FA2LKUFYUFFDegzwy");
+  emailjs.init("IkPih8j8zY6dbBKeY");
 
   const contactForm = document.getElementById("contactForm");
   const submitBtn = document.getElementById("submitBtn");
@@ -23,10 +23,10 @@ document.addEventListener("DOMContentLoaded", function () {
         subject: document.getElementById("subject").value,
         message: document.getElementById("message").value,
         date: new Date().toLocaleString(),
-        to_email: "uvincent26@gmail.com",
+        to_email: "chiefspalateltd@gmail.com",
       };
 
-      await emailjs.send("service_9vfos0d", "template_rc0okmo", templateParams);
+      await emailjs.send("service_wm9a1p7", "template_1dwkhtb", templateParams);
 
       showNotification(
         `Thank you ${templateParams.from_name}! Your message has been sent successfully.`,

@@ -465,6 +465,36 @@
             color: var(--primary-green);
             margin-bottom: 10px;
         }
+
+        .product-tabs {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    margin-bottom: 40px;
+}
+
+.tab-btn {
+    padding: 10px 18px;
+    border: none;
+    background: #eee;
+    cursor: pointer;
+    font-weight: 600;
+    border-radius: 6px;
+}
+
+.tab-btn.active {
+    background: #2c7a4b;
+    color: #fff;
+}
+
+.product-group {
+    display: none;
+}
+
+.product-group.active {
+    display: block;
+}
+
         
         /* Why Choose Us */
         .benefits {
@@ -563,6 +593,12 @@
             justify-content: center;
             color: var(--primary-green);
             font-size: 1.2rem;
+            
+        }
+
+        .icon-link {
+            text-decoration: none;
+            color: inherit;
         }
         
         .contact-form {
@@ -822,3 +858,50 @@
         .map-view{
             height: auto;
         }
+
+
+        /* Team sction */
+        .team-section {
+  padding: 80px 0;
+  background: #fafafa;
+}
+
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 30px;
+  margin-top: 50px;
+}
+
+.team-card {
+  background: #fff;
+  text-align: center;
+  padding: 25px 20px;
+  border-radius: 10px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.05);
+}
+
+.team-card img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 15px;
+}
+
+.team-card h3 {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+.team-card .role {
+  font-size: 14px;
+  font-weight: 500;
+  color: #2c7a4b;
+}
+
+.team-card .company {
+  font-size: 13px;
+  color: #666;
+}

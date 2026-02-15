@@ -61,3 +61,18 @@
                 }
             });
         });
+
+
+    //    Products tab toggle
+    const tabs = document.querySelectorAll('.tab-btn');
+    const groups = document.querySelectorAll('.product-group');
+
+    tabs.forEach(tab => {
+        tab.addEventListener('click', () => {
+            tabs.forEach(btn => btn.classList.remove('active'));
+            groups.forEach(group => group.classList.remove('active'));
+
+            tab.classList.add('active');
+            document.getElementById(tab.dataset.target).classList.add('active');
+        });
+    });
